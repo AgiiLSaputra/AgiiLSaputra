@@ -74,7 +74,7 @@
 ## ASCII Art
 
 <details open>
-<summary><b>✦ klik untuk lipat / buka</b></summary>
+<summary><b>✦ Open/Close </b></summary>
 
 ```
 ⣿⣿⡿
