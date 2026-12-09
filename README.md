@@ -130,6 +130,8 @@
 
 <br>
 
+---
+
 <div align="center">
 
 <img src="assets/Violet.gif" width="260" alt="Reze gif" />
