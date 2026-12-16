@@ -59,6 +59,19 @@
 
 </div>
 
+## Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AgiiLSaputra/AgiiLSaputra/output/snake-dark.svg" />
+  <img alt="Ular memakan kontribusi GitHub" src="https://raw.githubusercontent.com/AgiiLSaputra/AgiiLSaputra/output/snake.svg" width="100%" />
+</picture>
+
+</div>
+
+<br>
+
 <br>
 
 ## Let's Connect
