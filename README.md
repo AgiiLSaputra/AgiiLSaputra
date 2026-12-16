@@ -48,13 +48,13 @@
 
 <br>
 
-## Commit Activity
+## Contribution Snake
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AgiiLSaputra/AgiiLSaputra/output/galaga-contribution-graph-dark.svg" />
-  <img alt="Galaga menembak kontribusi GitHub" src="https://raw.githubusercontent.com/AgiiLSaputra/AgiiLSaputra/output/galaga-contribution-graph.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AgiiLSaputra/AgiiLSaputra/output/snake-dark.svg" />
+  <img alt="Ular memakan kontribusi GitHub" src="https://raw.githubusercontent.com/AgiiLSaputra/AgiiLSaputra/output/snake.svg" width="100%" />
 </picture>
 
 </div>
