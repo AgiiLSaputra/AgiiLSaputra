@@ -48,6 +48,19 @@
 
 <br>
 
+## Commit Activity
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AgiiLSaputra/AgiiLSaputra/output/galaga-contribution-graph-dark.svg" />
+  <img alt="Galaga menembak kontribusi GitHub" src="https://raw.githubusercontent.com/AgiiLSaputra/AgiiLSaputra/output/galaga-contribution-graph.svg" width="100%" />
+</picture>
+
+</div>
+
+<br>
+
 ## Full-Stack Ambition
 
 <div align="center">
@@ -58,19 +71,6 @@
 ![DevOps Engineer](https://img.shields.io/badge/-DevOps%20Engineer-2ECC71?style=for-the-badge)
 
 </div>
-
-## Contribution Snake
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AgiiLSaputra/AgiiLSaputra/output/snake-dark.svg" />
-  <img alt="Ular memakan kontribusi GitHub" src="https://raw.githubusercontent.com/AgiiLSaputra/AgiiLSaputra/output/snake.svg" width="100%" />
-</picture>
-
-</div>
-
-<br>
 
 <br>
 
@@ -84,46 +84,11 @@
 
 <br>
 
-## ASCII Art
-
-<details open>
-<summary><b>✦ Open/Close </b></summary>
-
-```
-⣿⣿⡿
-⣿⣿⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀
-⣿⣿⡇⠀⠀⠀⠀⠀⠚⠀⠀⠀⠀⠀⠀⠸⠀⠸⡄
-⣿⣿⣿⠀⠀⠀⠀⠀⢠⡀⠀⠀⠀⠀⠀⢠⠀⠀⢣⠀⠀⠀⠀⠀⠀⢠
-⣿⣿⣿⣟⣄⠀⠀⠀⠀⠉⠀⠀⠀⠀⠀⠀⠀⠀⠈⠀⠀⠀⠀⠀⠀⠛
-⣿⣿⣿⡿⠂⡄⠀⠀⠀⠀⣀⠀⠀⠈⢆⡀⠀⣁⠀⠳⡀⠀⠀⠀⢺⡇
-⣿⣿⢟⠍⠀⠀⠀⠀⠀⠈⠻⡄⣸⣦⡀⠹⣷⣎⡑⠂⠀⠀⠈⠲
-⡿⣫⠎⠀⠀⠀⠀⠀⠀⣝⠓⣔⠻⣿⣿⣿⣿⣿⣥⣴⣾⣿⡆
-⣾⠏⠀⠀⠀⠀⠀⠀⢰⣫⣾⣿⣷⣾⡿⣿⣿⣿⣧⣄⣉⠙⠻⠦⠼⠇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-⡗⠀⠀⠀⠀⠀⠀⢴⣿⣿⣿⣿⣿⣿⣿⣷⣽⣿⣿⣿⣿⣿⣶⣶⠖⣐⣁⠄⡀
-⠀⢀⠀⠀⠀⠀⠀⠀⠻⣿⢿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣯⡛⠿⢾⢟⢕⣼⣆⢀
-⢠⠂⠀⠀⠀⠀⠀⠀⢸⣾⣿⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣶⣧⣯⣭⡏⢸
-⡴⠀⠀⠀⠀⠀⠀⠀⠀⠻⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡧⢸
-⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀⣮⣟⡻⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇⠘
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠙⢿⣿⣷⣽⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⡴
-⠆⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠿⠃
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠿⢟⣛⣭⣤⣶⣾⣋⡄
-⠀⠀⠀⠀⠸⠀⠀⠀⠀⠀⠀⠀⠙⠛⠛⠛⠛⠋⠉⠉⠀⠈⢻⣿⣿⣿⣿⣿⣿⣿
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠹⣿⣿⣿⣿⡿⠃
-⠀⢀⠀⠀⠠⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢿⡿⢟⠉⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀
-⣶⠈⠀⠀⠃⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣪⠎⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣤⣾⣿⡇
-⠁⢠⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⣶⣿⣿⣿⣿⡇
-⣶⠘⣧⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣴⣿⣿⣿⣿⣿⣿⡇
-⠛⠐⠛⠃⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠂⠀⠀⠉⠀⠀⠐⠛⠛⠛⠛⠛⠛⠛⠃
-```
-</details>
-
-<br>
-
 ---
 
 <div align="center">
 
-<img src="assets/Violet.gif" width="260" alt="Reze gif" />
+<img src="assets/Violet.gif" width="260" alt="Violet gif" />
 
 *"Setiap repository adalah bab baru."*
 
